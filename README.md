@@ -36,7 +36,7 @@ javascript:(function(){if(window.__sf){window.__sf.toggle();return;}const s=docu
 sequenceDiagram
     autonumber
     participant B as Browser
-    participant F as ctrlfplus.js
+    participant F as ctrlf.plus.js
     participant HF as Hugging Face
     participant D as DOM (Web Page)
  
