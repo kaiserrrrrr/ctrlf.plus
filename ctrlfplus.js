@@ -1,7 +1,6 @@
 /* ctrlfplus.js v1.1.0
  * ===================
- * Semantic page search bookmarklet. Works on HTML pages and on plain-text
- * files that Chrome displays as text (.txt, .md, .json, .csv, code files).
+ * Client-side AI semantic page search bookmarklet
  * Project: https://github.com/kaiserrrrrr/ctrlf.plus
  */
 
