@@ -318,6 +318,13 @@ function init() {
     const [queryVector] = output.tolist();
     if (seq !== state.seq) return;
 
+    console.table(
+    state.blocks
+    .map(b => ({ score: dot(queryVector, b.vector).toFixed(3), text: b.text.slice(0, 70) }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 8)
+    );
+
     const tokens = query.toLowerCase().split(/\s+/).filter(t => t.length > 1);
 
     const hits = state.blocks
