@@ -2,7 +2,7 @@
 
 **Find text by meaning, not just by words.**
  
-ctrlf.plus is a browser search tool that works like Ctrl+F and adds a language model on top. Type a question or a phrase and it highlights the passages that answer it, even when they use different words. The model is [Kaiserrrrrr/ctrlfplus](https://huggingface.co/Kaiserrrrrr/ctrlfplus), a fine-tuned version of `snowflake-arctic-embed-s`, and it runs entirely in the browser.
+ctrlf.plus is a browser search tool that works like Ctrl+F and adds a language model on top. Type a question or a phrase and it highlights the passages that answer it, even when they use different words. The model used is [Kaiserrrrrr/ctrlfplus](https://huggingface.co/Kaiserrrrrr/ctrlfplus), a fine-tuned version of `snowflake-arctic-embed-s`, and it runs entirely in the browser.
 
 ---
  
