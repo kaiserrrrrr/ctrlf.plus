@@ -1,6 +1,6 @@
 /* ctrlfplus.js v1.1.0
  * ===================
- * Client-side AI semantic page search bookmarklet
+ * A client-side AI semantic page search bookmarklet
  * Project: https://github.com/kaiserrrrrr/ctrlf.plus
  */
 
