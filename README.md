@@ -1,12 +1,12 @@
-# CtrlF+
+# CtrlF.plus
 
 **Find text by meaning, not just by words.**
  
-ctrlf.plus is a browser search tool that works like Ctrl+F and adds a language model on top. Type a question or a phrase and it highlights the passages that answer it, even when they use different words. The model used is [kaiserrrrrr/ctrlfplus](https://huggingface.co/kaiserrrrrr/ctrlfplus), a fine-tuned version of `snowflake-arctic-embed-s`, and it runs entirely in the browser.
+CtrlF.plus is a browser search tool that works like Ctrl+F and adds a language model on top. Type a question or a phrase and it highlights the passages that answer it, even when they use different words. The model used is [kaiserrrrrr/ctrlfplus](https://huggingface.co/kaiserrrrrr/ctrlfplus), a fine-tuned version of `snowflake-arctic-embed-s`, and it runs entirely in the browser.
 
 ---
  
-## Why ctrlf.plus?
+## Why CtrlF.plus?
  
 * **Works like Ctrl+F:** Exact and partial word matching, so `var` finds `variable` and `variables`.
 * **Finds meaning:** A query such as "how do plants make their own food" finds a paragraph about photosynthesis, although none of the words match.
