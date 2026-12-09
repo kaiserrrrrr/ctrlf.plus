@@ -76,4 +76,4 @@ Highlighting depends on the CSS Custom Highlight API, which requires Chrome 105 
 
 ## License
  
-&copy; CtrlF.plus 2026. Code released under the [GNU Affero General Public License v3.0](https://github.com/kaiserrrrrr/ctrlf.plus/blob/master/LICENSE). 
+&copy; CtrlF+ 2026. Code released under the [GNU Affero General Public License v3.0](https://github.com/kaiserrrrrr/ctrlf.plus/blob/master/LICENSE). 
